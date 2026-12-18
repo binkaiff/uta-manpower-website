@@ -1,88 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Official Documents | UTA Manpower</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link rel="stylesheet" href="css/official.css">
-</head>
-<body>
-  <div class="official-page">
-    <div class="official-header">
-      <h1><i class="fas fa-file-contract"></i> Official Documents</h1>
-      <p>Verified records</p>
-    </div>
 
-    <div class="official-grid" id="officialGrid">
-      <div class="official-card" data-doc-title="Association of Licensed" data-doc-file="official/official1.png">
-        <div class="official-card-preview">
-          <img src="official/official1.png" alt="Licence" class="card-img">
-          <span class="official-badge">01</span>
-        </div>
-        <div class="official-card-info">
-          <h3>Licence to Carry on the business of a foreign Employment Agency</h3>
-          <div class="client"></div>
-        </div>
-      </div>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Official licences and company records." name="description"/><meta content="#FFFFFF" name="theme-color"/><meta content="Official Documents | UTA Manpower Service" property="og:title"/><meta content="Official licences and company records." property="og:description"/><meta content="https://www.utamanpower.com/assets/images/hero/hero-workforce.webp" property="og:image"/><meta content="website" property="og:type"/><title>Official Documents | UTA Manpower Service</title><link href="assets/images/brand/logo.webp" rel="icon"/><link href="https://www.utamanpower.com/official.html" rel="canonical"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="assets/css/style.css?v=3.0-r7" rel="stylesheet"/><script defer="" src="assets/js/script.js?v=3.0-r7"></script><script defer="" src="assets/js/documents.js?v=3.0-r7"></script></head><body class="inner-page docs-body"><a class="skip" href="#main">Skip to content</a><header class="uta-header" id="site-header"><div class="uta-capsule"><a class="uta-logo" href="index.html#home" aria-label="UTA Manpower Service — home"><span class="uta-logo-badge"><img alt="" height="40" src="assets/images/brand/logo.webp" width="40"/></span><span class="uta-logo-text"><strong>UTA Manpower</strong><small>Recruitment &amp; Ticketing</small></span></a><nav aria-label="Main navigation" class="uta-nav" id="nav"><div class="uta-links"><a href="index.html#home" style="--i:0">Home</a><a href="index.html#about" style="--i:1">About</a><a href="index.html#services" style="--i:2">Services</a><a href="index.html#jobs" style="--i:3">Jobs</a><a href="index.html#team" style="--i:4">Our Team</a><a href="index.html#gallery" style="--i:5">Gallery</a><a href="index.html#recognition" class="active" aria-current="page" style="--i:6">Recognition</a></div><a class="uta-cta" href="index.html#contact">Contact Us <span aria-hidden="true" class="arr">→</span></a></nav><button aria-controls="nav" aria-expanded="false" aria-label="Open navigation" class="uta-burger" type="button"><span></span><span></span><span></span></button></div></header><main id="main" class="docs-page"><section class="dc-head"><div class="wrap">
 
-      <div class="official-card" data-doc-title="Association of Licensed" data-doc-file="official/official2.png">
-        <div class="official-card-preview">
-          <img src="official/official2.png" alt="Licence" class="card-img">
-          <span class="official-badge">02</span>
-        </div>
-        <div class="official-card-info">
-          <h3>Building Professional Capacity of Licensed Foreign Employment Agents in Sri Lanka</h3>
-          <div class="client"></div>
-        </div>
-      </div>
-
-      <div class="official-card" data-doc-title="Association of Licensed" data-doc-file="official/official3.png">
-        <div class="official-card-preview">
-          <img src="official/official3.png" alt="Licence" class="card-img">
-          <span class="official-badge">03</span>
-        </div>
-        <div class="official-card-info">
-          <h3>Association of Licenced Foriegn Emplotment Agencies</h3>
-          <div class="client"></div>
-        </div>
-      </div>
-
-      <div class="official-card" data-doc-title="Association of Licensed" data-doc-file="official/official4.png">
-        <div class="official-card-preview">
-          <img src="official/official4.png" alt="Licence" class="card-img">
-          <span class="official-badge">04</span>
-        </div>
-        <div class="official-card-info">
-          <h3>Taxpayer Identification Certificate</h3>
-          <div class="client"></div>
-        </div>
-      </div>   
-    </div>
-
-    <div class="back-button-bottom">
-      <button class="back-btn-bottom" id="backToHomeBtn"><i class="fas fa-arrow-left"></i> Back to Home</button>
-    </div>
-  </div>
-
-  <div class="modal" id="docModal">
-    <div class="modal-content">
-      <span class="close-modal" id="closeModalBtn">&times;</span>
-      <i class="fas fa-image" style="font-size: 3rem; color: #b91c1c;"></i>
-      <h3 id="modalTitle">Document Title</h3>
-      <p id="modalClient"></p>
-      <p id="modalDate"></p>
-      <button class="view-doc-btn" id="viewDocBtn">View Document <i class="fas fa-external-link-alt"></i></button>
-    </div>
-  </div>
-
-  <div class="lightbox" id="lightbox">
-    <span class="lightbox-close" id="lightboxClose">&times;</span>
-    <img class="lightbox-image" id="lightboxImage" alt="Document Image">
-    <div class="lightbox-caption" id="lightboxCaption"></div>
-  </div>
-
-  <script src="js/official.js"></script>
-</body>
-</html>
+<p class="eyebrow reveal">DOCUMENT CENTRE · 02</p><h1 class="reveal" style="--d:.05s">Official Documents</h1><p class="dc-lead reveal" style="--d:.1s">Official licences and company records.</p>
+<nav aria-label="Document categories" class="dc-tabs"><a href="achievements.html"><b>01</b>Achievements</a><a href="official.html" aria-current="page"><b>02</b>Official</a><a href="registration.html"><b>03</b>Registration</a></nav></div></section>
+<section class="wrap dc-shell reveal" data-doc-centre style="--d:.1s">
+<aside aria-label="Document index" class="dc-index"><div class="dc-index-head"><strong>Document index</strong><span>4 documents</span></div>
+<ol class="dc-list" role="list"><li><button class="dc-item" data-i="0" style="--i:0" type="button" aria-current="true"><span class="dc-num">01</span><span><span class="dc-title">Licence to Carry on the business of a foreign Employment Agency</span></span></button></li><li><button class="dc-item" data-i="1" style="--i:1" type="button" aria-current="false"><span class="dc-num">02</span><span><span class="dc-title">Building Professional Capacity of Licensed Foreign Employment Agents in Sri Lanka</span></span></button></li><li><button class="dc-item" data-i="2" style="--i:2" type="button" aria-current="false"><span class="dc-num">03</span><span><span class="dc-title">Association of Licensed Foreign Employment Agencies</span></span></button></li><li><button class="dc-item" data-i="3" style="--i:3" type="button" aria-current="false"><span class="dc-num">04</span><span><span class="dc-title">Taxpayer Identification Certificate</span></span></button></li></ol></aside>
+<div aria-label="Document preview" class="dc-viewer" id="dc-viewer" role="region">
+<div class="dc-toolbar"><div class="dc-current"><strong id="dc-title">Licence to Carry on the business of a foreign Employment Agency</strong><small id="dc-sub">Document 1 of 4</small></div>
+<div class="dc-tools">
+<div class="dc-group" role="group" aria-label="Zoom"><button aria-label="Zoom out" class="dc-btn" data-act="out" title="Zoom out" type="button"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16ZM21 21l-4.3-4.3M8 11h6"/></svg></button><button aria-label="Reset zoom to 100%" class="dc-zoom" data-act="reset" id="dc-zoom" title="Reset zoom" type="button">100%</button><button aria-label="Zoom in" class="dc-btn" data-act="in" title="Zoom in" type="button"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16ZM21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></button></div>
+<div class="dc-group" role="group" aria-label="Document"><button aria-label="Reset zoom" class="dc-btn" data-act="reset" title="Reset zoom" type="button"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg></button><button aria-label="Previous document" class="dc-btn" data-act="prev" title="Previous document" type="button"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button><button aria-label="Next document" class="dc-btn" data-act="next" title="Next document" type="button"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button><button aria-label="Full screen" aria-pressed="false" class="dc-btn" data-act="full" id="dc-full" title="Full screen" type="button"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></svg></button></div></div></div>
+<div class="dc-stage" id="dc-stage" tabindex="0" aria-label="Document preview. Scroll to read; zoom with the controls."><div class="dc-canvas" id="dc-canvas"><div class="dc-skeleton" hidden id="dc-skeleton"></div><img alt="" class="dc-page" decoding="async" id="dc-page" hidden/></div>
+<div class="dc-unavailable" hidden id="dc-unavailable"><div><span class="lock"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6"/></svg></span><h3>Document unavailable</h3><p>The original file for this document could not be loaded. Please try again later or contact the UTA office.</p></div></div></div>
+<div class="dc-statusbar"><span class="dc-hint">Scroll to read · drag to pan when zoomed · ← → to switch</span><a href="#" id="dc-open" rel="noopener" target="_blank">Open original <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></svg></a></div>
+</div></section>
+<script id="doc-data" type="application/json">[{"title": "Licence to Carry on the business of a foreign Employment Agency", "src": "assets/documents/official/official1.png", "thumb": "assets/documents/thumbnails/official1.webp"}, {"title": "Building Professional Capacity of Licensed Foreign Employment Agents in Sri Lanka", "src": "assets/documents/official/official2.png", "thumb": "assets/documents/thumbnails/official2.webp"}, {"title": "Association of Licensed Foreign Employment Agencies", "src": "assets/documents/official/official3.png", "thumb": "assets/documents/thumbnails/official3.webp"}, {"title": "Taxpayer Identification Certificate", "src": "assets/documents/official/official4.png", "thumb": "assets/documents/thumbnails/official4.webp"}]</script><div class="doc-return"><a class="dc-back" href="index.html#recognition"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Back to Recognition</a></div></main><footer class="uta-end"><div class="wrap">
+<div class="end-top"><a class="end-brand" href="index.html#home"><img alt="" src="assets/images/brand/logo.webp" width="88" height="88"><span>UTA Manpower Service<small>Recruitment &amp; Ticketing</small></span></a>
+<div class="end-actions"><a href="index.html#contact">Hire Talent ↗</a><a href="index.html#jobs">Find a Job ↗</a></div></div>
+<div class="end-cols">
+<div><h3>Kalmunai office</h3><p>557, Main Street, Kalmunai-14,<br>Sri Lanka</p><a class="end-map" href="https://www.google.com/maps?cid=4118082756240768298" target="_blank" rel="noopener">Get directions ↗</a>
+<div class="end-social"><a href="mailto:utams1988@gmail.com" aria-label="Gmail"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M2 20V5q0-2 2-1l8 6 8-6q2-1 2 1v15h-4V10l-6 4.5L6 10v10z"/></svg></a><a aria-label="Facebook" href="https://www.facebook.com/share/17BszQ6PML/?mibextid=wwXIfr" rel="noopener" target="_blank"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M14 21v-8h3l.5-4H14V7c0-1 1-2 3-2V2h-3c-3 0-5 2-5 5v2H6v4h3v8"></path></svg></a><a aria-label="WhatsApp" href="https://wa.me/94778517874" rel="noopener" target="_blank"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M20 11.5a8.5 8.5 0 0 1-12.8 7.4L3 20l1.2-4.1A8.5 8.5 0 1 1 20 11.5Z"></path><path d="m9 8 1.2 2-1 1c1 2 2 3 4 3l1-1 2 1.2c-1 3-6 2-8-1s-2-5 1-5Z"></path></svg></a></div></div>
+<div><h3>Get in touch</h3>
+<div class="end-tel"><a href="tel:+94672220210">067 222 0210</a><a href="tel:+94672220248">067 222 0248</a></div>
+<div class="end-tel"><a href="tel:+94777733682">077 773 3682</a><a href="tel:+94778613271">077 861 3271</a></div>
+<a href="mailto:utams1988@gmail.com">utams1988@gmail.com</a></div>
+<div><h3>Company</h3><a href="index.html#about">About us</a><a href="index.html#services">Services</a><a href="index.html#team">Our team</a><a href="index.html#gallery">Gallery</a></div>
+<div><h3>Resources</h3><a href="achievements.html">Achievements</a><a href="official.html">Official documents</a><a href="registration.html">Registration documents</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSceYPuUm3FE5g7uI9vMxuAwoofAFUPsfxOfhWG9PL1D364JzQ/viewform?usp=publish-editor" target="_blank" rel="noopener">Submit your CV ↗</a></div>
+</div>
+<div class="end-base"><span>© 2026 UTA Manpower Service</span><span>SLBFE Licence No. 2179</span><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a class="end-up" href="#main" aria-label="Back to top">↑</a></div>
+</div></footer><button aria-label="Back to top" class="back-top">↑</button></body></html>
