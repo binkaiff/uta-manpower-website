@@ -1,0 +1,47 @@
+/* Keep the original cards available if a photo or script fails. */
+#team.map-ready {
+  padding: 0;
+  background: white;
+}
+#team.map-ready > .wrap {
+  display: none;
+}
+#team .team-map {
+  width: min(100%, 1600px);
+  margin: auto;
+  position: relative;
+}
+#team .team-map canvas {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16/9;
+}
+#team .team-map button {
+  position: absolute;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  border-radius: 16px;
+  transform: translate(-50%, -50%);
+  touch-action: manipulation;
+}
+#team .team-map button:focus-visible {
+  outline: 2px solid #ab151e;
+  outline-offset: 2px;
+}
+#team .team-map button:last-child {
+  border-radius: 50%;
+}
+@media (hover: hover) {
+  #team .team-map button:hover {
+    background: #ae192006;
+  }
+}
+@media (max-width: 850px) {
+  #team .team-map {
+    max-width: 450px;
+  }
+  #team .team-map canvas {
+    aspect-ratio: 400/784;
+  }
+}
