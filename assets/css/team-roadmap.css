@@ -1,4 +1,3 @@
-/* Keep the original cards available if a photo or script fails. */
 #team.map-ready {
   padding: 0;
   background: white;
@@ -7,41 +6,322 @@
   display: none;
 }
 #team .team-map {
-  width: min(100%, 1600px);
-  margin: auto;
   position: relative;
+  margin: auto;
+  width: min(100%, 1600px);
+  container-type: inline-size;
+  color: #181b21;
+  --accent: #ad1925;
+  --portrait: 9.75cqw;
+  font-family: var(--head);
+  line-height: 1.3;
 }
-#team .team-map canvas {
-  width: 100%;
-  display: block;
-  aspect-ratio: 16/9;
+.team-map .tm-stage {
+  position: relative;
+  height: 56.25cqw;
+  isolation: isolate;
 }
-#team .team-map button {
+.team-map .tm-title {
   position: absolute;
-  border: 0;
-  background: transparent;
+  top: 3.55cqw;
+  width: 100%;
+  text-align: center;
+}
+.team-map .tm-title span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.4cqw;
+  color: var(--accent);
+  font-size: 1.03cqw;
+  letter-spacing: 0.16em;
+  font-weight: 700;
+}
+.team-map .tm-title span:before,
+.team-map .tm-title span:after {
+  content: "";
+  height: 1px;
+  width: 3cqw;
+  background: currentColor;
+}
+.team-map .tm-title h2 {
+  font: 700 4.15cqw/1.14 var(--head);
+  letter-spacing: -0.05em;
+  margin: 1.35cqw 0 0;
+  color: inherit;
+}
+.team-map button {
+  position: absolute;
+  display: block;
+  background: none;
   padding: 0;
-  border-radius: 16px;
-  transform: translate(-50%, -50%);
+  border: 0;
   touch-action: manipulation;
-}
-#team .team-map button:focus-visible {
-  outline: 2px solid #ab151e;
-  outline-offset: 2px;
-}
-#team .team-map button:last-child {
+  color: inherit;
+  transform: translate(-50%, -50%);
   border-radius: 50%;
+  font-family: inherit;
 }
-@media (hover: hover) {
-  #team .team-map button:hover {
-    background: #ae192006;
-  }
+.team-map button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1cqw;
+}
+.team-map .tm-person {
+  width: var(--portrait);
+  height: var(--portrait);
+  left: var(--x);
+  top: var(--y);
+}
+.tm-face,
+.tm-face img,
+.tm-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  height: 100%;
+  width: 100%;
+}
+.tm-face {
+  background: white;
+  box-shadow:
+    0 0 0 0.43cqw white,
+    0 0.42cqw 1.6cqw #180f182e;
+  will-change: transform;
+}
+.tm-face img {
+  object-fit: cover;
+  display: block;
+  max-width: none;
+}
+.tm-face .tm-ring {
+  box-shadow:
+    0 0 0 0.38cqw white,
+    0 0 0 0.56cqw var(--accent);
+  opacity: 0;
+}
+.tm-face b {
+  position: absolute;
+  bottom: -1.12cqw;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  place-items: center;
+  width: 2.38cqw;
+  height: 2.38cqw;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 0.19cqw white;
+  color: white;
+  font-size: 0.91cqw;
+}
+.tm-label {
+  position: absolute;
+  display: block;
+  top: calc(100% + 2.7cqw);
+  width: 16cqw;
+  left: 50%;
+  transform: translateX(-50%);
+  font: 700 1.58cqw/1.22 var(--head);
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+}
+.tm-person.upper .tm-label {
+  top: auto;
+  bottom: calc(100% + 1.55cqw);
+}
+.tm-label small {
+  display: block;
+  margin-top: 0.4cqw;
+  color: var(--accent);
+  font: 700 1.14cqw/1.3 var(--head);
+  letter-spacing: -0.015em;
+}
+.team-map .tm-path {
+  position: absolute;
+  pointer-events: none;
+  overflow: visible;
+  z-index: -1;
+}
+.tm-path path {
+  fill: none;
+  stroke-linecap: round;
+}
+.tm-path .trail {
+  stroke: #d8c7cb;
+  stroke-dasharray: 1 9;
+  stroke-width: 3;
+}
+.tm-path .ink {
+  stroke: var(--accent);
+  stroke-width: 3.6;
+  stroke-dasharray: 1 2;
+}
+.tm-path circle {
+  fill: var(--accent);
+  stroke: white;
+  stroke-width: 3;
+}
+.tm-details {
+  position: absolute;
+  top: 47.5cqw;
+  left: 5.5cqw;
+  width: 89cqw;
+  height: 7.6cqw;
+  border-top: 1px solid #e5e3e3;
+}
+.tm-detail {
+  display: flex;
+  position: absolute;
+  align-items: center;
+  inset: 0 9cqw 0 0;
+  font-size: 1.33cqw;
+  line-height: 1.35;
+  color: #454953;
+  opacity: 0;
+}
+.tm-detail b {
+  width: 7.2cqw;
+  color: var(--accent);
+  font-size: 1.12cqw;
+  letter-spacing: 0.03em;
+}
+.tm-detail strong {
+  width: 13.5cqw;
+  color: #181b21;
+  font-size: 1.45cqw;
+  letter-spacing: -0.03em;
+}
+.tm-detail span {
+  border-left: 1px solid #ddd;
+  padding-left: 2cqw;
+}
+.team-map .tm-play {
+  top: 51.3cqw;
+  left: 89.5cqw;
+  width: 3.5cqw;
+  height: 3.5cqw;
+  display: grid;
+  place-items: center;
+  min-width: 35px;
+  min-height: 35px;
+}
+.tm-play svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.tm-play path {
+  fill: #202227;
+}
+.tm-play circle {
+  stroke: #eee;
+  fill: none;
+  stroke-width: 2;
+}
+.tm-play circle:last-of-type {
+  stroke: var(--accent);
+  stroke-dasharray: 1 1;
+  transform-origin: center;
+  transform: rotate(-90deg);
 }
 @media (max-width: 850px) {
   #team .team-map {
     max-width: 450px;
+    --portrait: 17cqw;
   }
-  #team .team-map canvas {
-    aspect-ratio: 400/784;
+  .team-map .tm-stage {
+    height: 196cqw;
+  }
+  .team-map .tm-title {
+    top: 6cqw;
+  }
+  .team-map .tm-title h2 {
+    font-size: 8cqw;
+    margin-top: 4cqw;
+  }
+  .team-map .tm-title span {
+    font-size: 2.6cqw;
+    gap: 3cqw;
+  }
+  .team-map .tm-title span:before,
+  .team-map .tm-title span:after {
+    width: 6cqw;
+  }
+  .team-map .tm-person {
+    left: 16.75cqw;
+    top: var(--my);
+  }
+  .team-map .tm-person:not(.upper) {
+    left: 83.25cqw;
+  }
+  .tm-face {
+    box-shadow:
+      0 0 0 1cqw white,
+      0 1cqw 3cqw #17080820;
+  }
+  .tm-face .tm-ring {
+    box-shadow:
+      0 0 0 1cqw white,
+      0 0 0 1.45cqw var(--accent);
+  }
+  .tm-face b {
+    font-size: 2.25cqw;
+    width: 5.5cqw;
+    height: 5.5cqw;
+    bottom: -2.5cqw;
+    box-shadow: 0 0 0 0.5cqw white;
+  }
+  .tm-person .tm-label,
+  .tm-person.upper .tm-label {
+    top: 50%;
+    bottom: auto;
+    left: auto;
+    right: calc(100% + 7cqw);
+    transform: translateY(-50%);
+    font-size: 4.25cqw;
+    width: 53cqw;
+    text-align: right;
+  }
+  .tm-person.upper .tm-label {
+    right: auto;
+    left: calc(100% + 7cqw);
+    text-align: left;
+  }
+  .tm-label small {
+    font-size: 3.22cqw;
+    margin-top: 1cqw;
+  }
+  .tm-details {
+    top: 166cqw;
+    height: 26cqw;
+  }
+  .tm-detail {
+    display: grid;
+    grid-template-columns: 18cqw auto;
+    grid-template-rows: 7cqw auto;
+    align-content: start;
+    inset: 4cqw 0 0;
+  }
+  .tm-detail b {
+    font-size: 3cqw;
+    width: auto;
+  }
+  .tm-detail strong {
+    font-size: 4.3cqw;
+    width: auto;
+  }
+  .tm-detail span {
+    grid-column: 1/-1;
+    padding: 1cqw 0 0;
+    border: 0;
+    font-size: 3.65cqw;
+    align-self: start;
+    max-width: 76cqw;
+  }
+  .team-map .tm-play {
+    top: 7.45cqw;
+    left: 90cqw;
+    width: 10cqw;
+    height: 10cqw;
   }
 }
